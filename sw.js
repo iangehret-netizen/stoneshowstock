@@ -1,4 +1,4 @@
-const CACHE_NAME = "sss-app-v10";
+const CACHE_NAME = "sss-app-v11";
 const ASSETS_TO_CACHE = [
   "./",
   "./index.html",
