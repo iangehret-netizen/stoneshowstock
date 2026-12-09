@@ -1,10 +1,11 @@
-const CACHE_NAME = "sss-app-v11";
+const CACHE_NAME = "sss-app-v12";
 const ASSETS_TO_CACHE = [
   "./",
   "./index.html",
   "./bundle.js",
   "./firebase-vendor.js",
   "./additions.js",
+  "./feednames.js",
   "./v90.js",
   "./sync.js",
   "./showman.js",
